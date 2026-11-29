@@ -25,3 +25,14 @@ function updateService(key){
 document.querySelectorAll(".service-option").forEach(button=>button.addEventListener("click",()=>updateService(button.dataset.service)));
 document.addEventListener("silv-language-change",()=>updateService(activeService));
 if(lang==="es")updateService(activeService);
+
+
+document.querySelectorAll(".project-entry").forEach(entry=>{
+  entry.addEventListener("toggle",()=>{
+    if(entry.open){
+      document.querySelectorAll(".project-entry").forEach(other=>{
+        if(other!==entry) other.open=false;
+      });
+    }
+  });
+});
