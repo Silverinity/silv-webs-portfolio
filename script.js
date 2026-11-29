@@ -44,3 +44,21 @@ document.querySelectorAll(".project-details").forEach(item=>{
     }
   });
 });
+
+document.querySelectorAll("[data-open-project]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const details=document.getElementById(button.dataset.openProject);
+    if(!details)return;
+    const opening=!details.open;
+    document.querySelectorAll(".project-details").forEach(other=>{other.open=false});
+    details.open=opening;
+    document.querySelectorAll("[data-open-project]").forEach(other=>other.setAttribute("aria-expanded",String(other===button&&opening)));
+    if(opening) details.scrollIntoView({behavior:"smooth",block:"center"});
+  });
+});
+document.querySelectorAll(".project-details").forEach(details=>{
+  details.addEventListener("toggle",()=>{
+    const button=document.querySelector('[data-open-project="'+details.id+'"]');
+    if(button)button.setAttribute("aria-expanded",String(details.open));
+  });
+});
