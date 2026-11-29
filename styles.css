@@ -85,7 +85,7 @@ img{max-width:100%;display:block}
 .project-type,.detail-label{font:8px var(--mono);letter-spacing:.11em;color:var(--blue);margin:0 0 8px}
 .project-summary h3{font:normal 37px/.95 var(--serif);letter-spacing:-.025em;margin:0}
 .project-description{font-size:12px;line-height:1.8;color:var(--muted);max-width:430px;margin:0}
-.project-open{width:38px;height:38px;display:grid;place-items:center;border:1px solid #aeb5b1;color:var(--blue);font-size:17px;transition:background .18s,color .18s}
+.project-open{appearance:none;background:transparent;cursor:pointer;width:38px;height:38px;display:grid;place-items:center;border:1px solid #aeb5b1;color:var(--blue);font-size:17px;transition:background .18s,color .18s}
 .project-open:hover{background:var(--blue);color:white}
 .project-details{border-top:1px solid var(--line);margin-top:7px}
 .project-details summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;list-style:none;padding:13px 0 2px;color:#535b54;font-size:10px;font-weight:600}
