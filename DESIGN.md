@@ -49,3 +49,16 @@ Convince small-business owners that Silv Webs can design and build a clear, prof
 - Responsive layouts for desktop and mobile.
 - Open Graph metadata references og-image.svg.
 - Project preview images are sourced from the existing public demo URLs via thum.io; if the screenshot service is unavailable, the live project links remain available.
+
+
+## November 2026 — animated hero and stronger work presentation
+
+The follow-up direction uses Land-book's portfolio and case-study collections as a structural reference: larger work previews, clearer project context, and project details that expand as a proper case-study panel. Supahero's Untold hero is the motion reference: an immersive opening with a restrained animated atmosphere rather than a static colour block.
+
+Implementation decisions:
+- The opening section becomes a dark, full-width hero with slow orbital linework, drifting muted light fields, a fine grid, and a scroll cue. Motion is CSS-only, lightweight, and disabled for reduced-motion preferences.
+- Two actual website previews overlap in a composed showcase, making the work visible before the visitor scrolls.
+- Project entries become editorial two-column case studies with large screenshots and a separate expandable details row.
+- The palette stays restrained: deep charcoal-green, desaturated sea-glass, and the existing warm paper sections. No neon, purple, heavy glow, or generic gradient blob.
+- No testimonial section, invented client feedback, or implied commissioned work. Self-initiated projects remain clearly labelled as concepts.
+- Mobile layout stacks the previews and project information; animation is reduced for accessibility.
