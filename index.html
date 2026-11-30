@@ -173,6 +173,7 @@ items.forEach((item) =&gt; observer.observe(item));</code></pre></div><div class
 </main>
 <footer class="site-footer shell"><span>© <strong id="year">2026</strong> SILV WEBS</span><span>INDEPENDENT WEB DESIGN & DEVELOPMENT</span><span>MADE WITH INTENTION ↗</span></footer>
 <script>
+document.querySelectorAll(".project-image img").forEach(img=>img.addEventListener("error",()=>{img.style.display="none";const fallback=img.nextElementSibling;if(fallback)fallback.style.display="grid"}));
 const pages=[...document.querySelectorAll(".page")],navButtons=[...document.querySelectorAll("[data-page]")],nav=document.querySelector("#nav");
 function showPage(name){pages.forEach(p=>p.classList.toggle("active",p.id===name));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===name));nav.classList.remove("open");window.scrollTo({top:0,behavior:"smooth"});history.replaceState(null,"","#"+name)}
 navButtons.forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
