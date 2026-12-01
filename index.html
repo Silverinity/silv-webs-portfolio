@@ -191,6 +191,128 @@
 @media(max-width:600px){.work-heading{padding-top:65px}.work-countline{gap:9px;font-size:7px}.work-feature-grid{grid-template-columns:1fr;gap:16px}.project-visual{height:clamp(230px,70vw,300px)}.project-copy{padding:19px}.project-copy h2{font-size:38px}.project-description{font-size:12px}.project-card-compact .project-image{height:clamp(205px,65vw,260px)}.project-info{padding:17px}.work-footnote{flex-direction:column;gap:8px;font-size:7px}.city-preview-footer{font-size:6px}.forma-preview-workspace{padding:15px 7%;gap:13px}}
 @media(prefers-reduced-motion:reduce){.city-roads path,.city-node,.forma-paper{animation:none!important}.project-card[data-reveal]{opacity:1;transform:none}}
 
+
+/* Refined project gallery: larger product-led previews */
+.work-heading{padding-bottom:32px}
+.work-heading h1{font-size:clamp(58px,7vw,88px);line-height:.91;letter-spacing:-.075em}
+.work-heading>p:not(.eyebrow){max-width:560px;color:#c0c1b6;font-size:15px;line-height:1.75;margin-top:22px}
+.work-countline{margin-top:27px}
+.work-feature-grid{grid-template-columns:1fr;gap:27px}
+.project-card-featured{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(290px,.78fr);align-items:stretch;background:#171914;border-color:#393c32;min-height:475px}
+.project-card-featured .project-visual{height:100%;min-height:475px}
+.project-card-featured .project-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(25px,4vw,48px)}
+.project-card-featured .project-copy h2{font-size:clamp(45px,5.5vw,68px);margin:23px 0 14px}
+.project-card-featured .project-description{font-size:14px;line-height:1.8}
+.project-card-featured .project-tags{margin-top:23px;gap:7px}
+.project-card-featured .tag{font-size:8px;padding:7px 9px}
+.project-card-featured .project-more{margin-top:28px}
+.project-live-note{display:inline-flex;align-items:center;gap:9px;color:#a6a99b;font:8px var(--mono);letter-spacing:.1em;padding:12px 0}
+.project-live-note:before{content:"";width:6px;height:6px;background:#d2a56d;border-radius:50%}
+.project-visual-city{background:#101b1e;color:#eef3ed;min-height:475px}
+.city-appbar,.forma-appbar{height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-bottom:1px solid #ffffff19;background:#142326;position:relative;z-index:2}
+.city-brand{display:flex;align-items:center;gap:9px;font:700 15px var(--body);letter-spacing:-.05em}
+.city-brand>i{width:10px;height:10px;background:#c8d879;display:block;transform:rotate(45deg);box-shadow:0 0 14px #c8d87966}
+.city-brand b{font:8px var(--mono);font-weight:400;color:#8da39c;letter-spacing:.1em}
+.city-app-actions{display:flex;gap:18px;align-items:center}
+.city-live,.city-clock{font:8px var(--mono);letter-spacing:.08em;color:#9eb6aa}
+.city-live i,.forma-saved i{display:inline-block;width:6px;height:6px;background:#a9d8a7;border-radius:50%;margin-right:6px;box-shadow:0 0 10px #a9d8a7}
+.city-dashboard{position:absolute;inset:48px 0 34px;display:grid;grid-template-columns:190px minmax(0,1fr)}
+.city-side-panel{position:relative;z-index:2;padding:20px 17px;background:#172629;border-right:1px solid #ffffff15}
+.city-ui-kicker,.forma-panel-heading,.forma-input-label{font:7px var(--mono);letter-spacing:.12em;color:#8fa49c}
+.city-side-panel>strong{display:block;font:700 29px var(--display);letter-spacing:-.08em;margin-top:10px}
+.city-side-panel>strong span{color:#d7e57e}
+.city-side-panel>p{font-size:9px;color:#8fa49c;line-height:1.5;margin:2px 0 17px}
+.city-condition{padding:12px 10px;background:#1f3435;border:1px solid #395050}
+.city-condition>span,.city-condition>small{display:block;font:6px var(--mono);letter-spacing:.08em;color:#9fb3a8}
+.city-condition>b{display:block;font:700 31px var(--display);letter-spacing:-.06em;margin:4px 0;color:#e3e8d9}
+.city-condition>b small{font:8px var(--mono);color:#92a59b;letter-spacing:0}
+.city-condition>i{display:block;height:3px;background:#526765;margin:8px 0}
+.city-condition>i em{display:block;width:72%;height:100%;background:#c9d77a}
+.city-side-stat{display:flex;justify-content:space-between;gap:5px;border-bottom:1px solid #ffffff15;padding:11px 0;color:#91a59d;font:6px var(--mono);letter-spacing:.05em}
+.city-side-stat b{color:#e1e9df;font-size:8px;font-weight:500}
+.city-map-stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 48% 49%,#254448 0,#1a3033 48%,#132326 100%)}
+.city-map-wash{position:absolute;inset:0;opacity:.5;background-image:linear-gradient(#8aa6a022 1px,transparent 1px),linear-gradient(90deg,#8aa6a022 1px,transparent 1px);background-size:27px 27px}
+.city-map-lines{position:absolute;inset:-5%;width:110%;height:110%;fill:none;stroke:#9cb7a5;stroke-width:3;opacity:.65}
+.city-map-lines path{stroke-dasharray:12 9;animation:roadFlow 17s linear infinite}
+.city-map-lines path:nth-child(3n){stroke:#e3b17c;stroke-width:4;opacity:.65}
+.city-district{position:absolute;color:#a6beb2;font:7px var(--mono);letter-spacing:.13em;opacity:.75}
+.city-district.cd1{left:47%;top:27%}.city-district.cd2{left:21%;top:20%}.city-district.cd3{right:13%;top:57%}.city-district.cd4{left:26%;bottom:18%}
+.city-pin{position:absolute;width:9px;height:9px;border-radius:50%;background:#dce67b;box-shadow:0 0 0 5px #dce67b24,0 0 18px #dce67b;animation:nodePulse 2.8s ease-in-out infinite}
+.city-pin.cp1{left:34%;top:35%}.city-pin.cp2{left:56%;top:57%;animation-delay:.7s}.city-pin.cp3{left:73%;top:29%;animation-delay:1.2s}.city-pin.cp4{left:43%;top:77%;animation-delay:1.6s}.city-pin.cp5{left:82%;top:69%;background:#e2a36e;box-shadow:0 0 0 5px #e2a36e24,0 0 18px #e2a36e;animation-delay:.3s}.city-pin.cp6{left:22%;top:62%;animation-delay:2s}
+.city-map-tooltip{position:absolute;left:48%;top:42%;display:flex;align-items:center;gap:8px;padding:9px 11px;background:#101b1eea;border:1px solid #ffffff27;box-shadow:0 8px 30px #0005}
+.city-map-tooltip>i{width:7px;height:7px;border-radius:50%;background:#e2a36e}
+.city-map-tooltip span{display:grid;gap:3px}.city-map-tooltip b{font:6px var(--mono);letter-spacing:.08em;color:#e8eee6}.city-map-tooltip small{font:7px var(--body);color:#9eafa5}
+.city-map-scale{position:absolute;left:13px;bottom:48px;color:#93aaa1;font:6px var(--mono);letter-spacing:.06em}.city-map-scale span{display:block;margin-top:4px;opacity:.6}
+.city-map-control{position:absolute;bottom:13px;right:13px;display:flex;padding:3px;background:#102023d9;border:1px solid #ffffff24;gap:2px}
+.city-map-control button{border:0;background:transparent;color:#9aafa4;padding:8px 9px;font:6px var(--mono);letter-spacing:.08em;cursor:pointer}
+.city-map-control button.active,.city-map-control button:hover{background:#d7e57e;color:#17211d}
+.city-map-stage[data-city-mode="air"] .city-pin{background:#8fc6d7;box-shadow:0 0 0 5px #8fc6d724,0 0 18px #8fc6d7}
+.city-map-stage[data-city-mode="air"] .city-map-lines path{stroke:#8fc6d7}
+.city-map-stage[data-city-mode="incidents"] .city-pin{background:#e2a36e;box-shadow:0 0 0 5px #e2a36e24,0 0 18px #e2a36e}
+.city-map-stage[data-city-mode="incidents"] .city-map-lines path{stroke:#e2a36e}
+.city-app-footer{position:absolute;bottom:0;left:0;right:0;height:34px;background:#142326;border-top:1px solid #ffffff17;display:flex;align-items:center;justify-content:space-around;color:#91a69b;font:6px var(--mono);letter-spacing:.08em}
+.city-app-footer i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#a9d8a7;margin-right:5px}
+.project-visual-forma{min-height:475px;background:#e8edf0;color:#24323a}
+.forma-appbar{background:#f8fafb;border-color:#d6dfe2;color:#65747b}
+.forma-wordmark{font:700 18px var(--body);letter-spacing:-.09em;color:#273840}.forma-wordmark span{color:#668b83}
+.forma-app-title{font:7px var(--mono);letter-spacing:.12em;color:#849197}
+.forma-saved{font:7px var(--mono);color:#73877d}
+.forma-saved i{width:5px;height:5px;background:#78a58a;box-shadow:none}
+.forma-workspace{position:absolute;inset:48px 0 34px;display:grid;grid-template-columns:39% 61%;padding:20px 22px;gap:16px;background:#e8edf0}
+.forma-control-panel{padding:4px 0 0 5px;min-width:0}
+.forma-panel-heading{display:flex;justify-content:space-between;color:#849197}.forma-panel-heading b{font-weight:400;color:#5f7c83}
+.forma-control-panel h3{font:600 clamp(21px,2.4vw,30px)/1.05 var(--display);letter-spacing:-.07em;margin:17px 0 19px;color:#26383e}
+.forma-control-panel h3 span{color:#6e9a8b}
+.forma-input-label{display:block;color:#829096;margin:12px 0 5px}
+.forma-input-demo{padding:8px 9px;border:1px solid #cbd6da;background:#f8fafb;color:#40535b;font:9px var(--body)}
+.forma-currency-switch{display:flex;gap:3px;margin-top:5px}
+.forma-currency-switch button{border:1px solid #c7d2d6;background:transparent;color:#667980;padding:6px 7px;font:7px var(--mono);cursor:pointer}
+.forma-currency-switch button.active,.forma-currency-switch button:hover{background:#344f56;color:#fff;border-color:#344f56}
+.forma-add-row{margin-top:17px;padding-top:10px;border-top:1px solid #cbd5d8;color:#557a72;font:7px var(--mono);letter-spacing:.05em}
+.forma-document-wrap{position:relative;min-width:0;display:grid;place-items:center}
+.forma-document{position:relative;z-index:2;width:min(100%,300px);min-height:350px;background:#fff;padding:22px 22px 16px;box-shadow:0 12px 32px #253c451c;transform:rotate(1.2deg);animation:paperLift 5s ease-in-out infinite}
+.forma-doc-top{display:flex;justify-content:space-between;align-items:center;color:#283941}
+.forma-doc-logo{font:700 22px var(--body);letter-spacing:-.1em}
+.forma-doc-top>span:last-child{font:7px var(--mono);letter-spacing:.12em;color:#849197}
+.forma-doc-id{margin-top:19px;color:#77878d;font:7px var(--mono)}
+.forma-doc-rule{height:1px;background:#e0e6e8;margin:11px 0 15px}
+.forma-doc-parties{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.forma-doc-parties div{display:grid;gap:4px}.forma-doc-parties small{font:6px var(--mono);color:#8c999e}.forma-doc-parties b{font:600 8px var(--body);color:#35464d}.forma-doc-parties span{font:7px var(--body);color:#89969b}
+.forma-doc-items-head{display:flex;justify-content:space-between;margin-top:23px;padding-bottom:7px;border-bottom:1px solid #e0e6e8;color:#89969b;font:6px var(--mono)}
+.forma-doc-line{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #eef1f2}
+.forma-doc-line>span{display:grid;gap:3px}.forma-doc-line b{font:600 8px var(--body);color:#3a4b51}.forma-doc-line small{font:6px var(--body);color:#94a0a4}
+.forma-doc-line strong{font:8px var(--body);color:#52646a;white-space:nowrap}.forma-doc-line i{font-style:normal}
+.forma-doc-total{display:flex;justify-content:space-between;align-items:center;margin-top:15px;padding-top:11px;border-top:1px solid #d5dfe2;color:#718087;font:7px var(--mono)}
+.forma-doc-total b{font:700 16px var(--body);color:#283b41}
+.forma-doc-thanks{margin-top:23px;color:#a0aaae;font:6px var(--mono);letter-spacing:.1em}
+.forma-doc-shadow{position:absolute;width:75%;height:30px;bottom:1%;background:#253d4520;filter:blur(16px);border-radius:50%}
+.forma-app-footer{position:absolute;bottom:0;left:0;right:0;height:34px;background:#f8fafb;border-top:1px solid #d6dfe2;display:flex;align-items:center;justify-content:space-around;color:#829096;font:6px var(--mono);letter-spacing:.08em}
+@keyframes roadFlow{to{stroke-dashoffset:-152}}
+@keyframes nodePulse{50%{transform:scale(1.35);box-shadow:0 0 0 9px #dce67b16,0 0 22px currentColor}}
+@keyframes paperLift{50%{transform:translateY(-5px) rotate(1.2deg)}}
+.project-card-chops{display:grid;grid-template-columns:1.3fr .7fr;margin-top:34px;border-color:#41443a;overflow:hidden}
+.chops-visual{min-height:255px;position:relative;overflow:hidden;background:#272a23}
+.chops-visual img{width:100%;height:100%;min-height:255px;object-fit:cover;object-position:top;opacity:.82;transition:transform .65s,opacity .3s}
+.project-card-chops:hover .chops-visual img{transform:scale(1.035);opacity:1}
+.chops-visual-overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(90deg,#111a 0%,transparent 70%),linear-gradient(0deg,#111b,transparent 50%);color:#f3f1e8}
+.chops-visual-overlay>span,.chops-visual-overlay>small{font:8px var(--mono);letter-spacing:.12em}
+.chops-visual-overlay>b{font:700 clamp(38px,5vw,62px) var(--display);letter-spacing:-.08em}
+.chops-visual-overlay>b span{font:17px var(--body);color:var(--lime);margin-left:10px}
+.chops-copy{padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.chops-copy h2{font:700 31px var(--display);letter-spacing:-.06em;margin:8px 0}
+.chops-copy p{color:#b9bbae;font-size:12px;line-height:1.8;margin:0}
+.chops-side{display:grid;gap:18px}
+.chops-side .project-tags{margin:0}
+.chops-side>a{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;color:var(--lime);font:8px var(--mono);letter-spacing:.1em}
+.chops-side>a b{font-size:15px;font-weight:400}
+.work-footnote{margin-top:30px}
+.project-card[data-reveal]{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),border-color .3s}
+.project-card[data-reveal].is-visible{opacity:1;transform:none}
+.project-card[data-reveal].is-visible:hover{transform:translateY(-4px)}
+@media(max-width:900px){.project-card-featured{grid-template-columns:1fr}.project-card-featured .project-visual{min-height:410px;height:410px}.project-card-featured .project-copy{padding:28px}.project-card-chops{grid-template-columns:1fr .85fr}.city-dashboard{grid-template-columns:165px minmax(0,1fr)}.city-side-panel{padding:16px 13px}.forma-document{width:min(100%,280px)}}
+@media(max-width:600px){.work-heading h1{font-size:clamp(51px,13vw,68px)}.work-heading>p:not(.eyebrow){font-size:13px}.work-feature-grid{gap:17px}.project-card-featured .project-visual{min-height:340px;height:340px}.city-dashboard{grid-template-columns:112px minmax(0,1fr)}.city-side-panel{padding:12px 9px}.city-side-panel>strong{font-size:22px}.city-side-panel>p{font-size:8px}.city-condition{padding:8px 7px}.city-condition>b{font-size:25px}.city-side-stat{font-size:5px;flex-direction:column;gap:3px}.city-side-stat b{font-size:7px}.city-appbar{padding:0 11px}.city-app-actions{gap:7px}.city-clock{display:none}.city-map-tooltip{left:33%;top:43%;padding:6px}.city-map-control{right:6px;bottom:8px}.city-map-control button{padding:7px 6px;font-size:5px}.city-map-scale{bottom:42px;font-size:5px}.city-app-footer{font-size:5px}.forma-workspace{grid-template-columns:35% 65%;padding:13px 10px;gap:8px}.forma-control-panel h3{font-size:21px;margin:12px 0}.forma-input-demo{font-size:7px;padding:7px}.forma-currency-switch{flex-wrap:wrap}.forma-currency-switch button{font-size:6px;padding:5px}.forma-document{width:100%;padding:15px 12px;min-height:310px}.forma-doc-logo{font-size:18px}.forma-doc-line{padding:8px 0}.forma-doc-total b{font-size:13px}.forma-appbar{padding:0 11px}.forma-app-title{display:none}.forma-saved{font-size:6px}.forma-app-footer{font-size:5px}.project-card-featured .project-copy{padding:21px}.project-card-featured .project-copy h2{font-size:48px}.project-card-chops{grid-template-columns:1fr}.chops-visual,.chops-visual img{min-height:210px;height:210px}.chops-copy{padding:20px}.chops-side .project-tags{gap:5px}}
+@media(prefers-reduced-motion:reduce){.city-map-lines path,.city-pin,.forma-document{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -211,51 +333,54 @@
 <section class="page" id="work">
   <div class="shell page-heading work-heading">
     <p class="eyebrow">01 / SELECTED WORK</p>
-    <h1>Four projects.<br><em>Different things, built well.</em></h1>
-    <p>A mix of practical tools, data-led interfaces and website concepts. Each project started with a problem or idea and grew into something you can explore.</p>
-    <div class="work-countline"><span><b>04</b> PROJECTS</span><i></i><span>DESIGN / BUILD / INTERACTION</span><i></i><span>PERSONAL BUILDS</span></div>
+    <h1>Things made<br><em>to be used.</em></h1>
+    <p>Two independent products, built around real use cases. One makes a complex city easier to read. The other makes everyday admin feel simpler.</p>
+    <div class="work-countline"><span><b>03</b> PROJECTS</span><i></i><span>PRODUCT / DATA / WEB</span><i></i><span>INDEPENDENT BUILDS</span></div>
   </div>
   <div class="shell section work-section">
     <div class="work-feature-grid">
       <article class="project-card project-card-featured project-card-city" data-reveal>
-        <div class="project-visual project-visual-city" aria-label="Stylised preview of the CityPulse dashboard">
-          <div class="city-preview-top"><span class="city-brand"><i></i> citypulse <b> / MADRID</b></span><span class="city-live"><i></i> LIVE DATA</span></div>
-          <div class="city-preview-map"><div class="city-map-grid"></div><svg class="city-roads" viewBox="0 0 720 360" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 290 C110 230 130 170 235 185 S390 270 490 170 S630 95 750 125"/><path d="M60 -20 C110 90 200 95 250 170 S320 270 300 390"/><path d="M350 -20 C315 75 405 115 450 175 S530 270 570 390"/><path d="M-20 90 C100 130 170 80 265 100 S430 70 520 30 S650 10 750 55"/><path d="M110 390 C170 300 220 270 330 255 S530 250 740 310"/></svg><span class="city-node n1"></span><span class="city-node n2"></span><span class="city-node n3"></span><span class="city-node n4"></span><span class="city-node n5"></span><span class="city-map-label l1">CENTRO</span><span class="city-map-label l2">CHAMARTÍN</span><span class="city-map-label l3">RETIRO</span><div class="city-map-legend"><i></i> TRAFFIC SENSOR <i></i> ROAD INTENSITY</div></div>
-          <div class="city-preview-footer"><span>TRAFFIC <b>LIVE</b></span><span>AIR QUALITY <b>MONITORING</b></span><span>21 DISTRICTS <b>MAP VIEW</b></span></div>
-          <span class="project-index">01 / DATA & MOBILITY</span>
+        <div class="project-visual project-visual-city" aria-label="Interactive preview of the CityPulse city dashboard">
+          <div class="city-appbar"><span class="city-brand"><i></i> citypulse <b> / MADRID</b></span><div class="city-app-actions"><span class="city-live"><i></i> CONNECTED</span><span class="city-clock">09:41:08</span></div></div>
+          <div class="city-dashboard">
+            <aside class="city-side-panel"><span class="city-ui-kicker">CITY OVERVIEW</span><strong>Madrid<span>.</span></strong><p>Live conditions across the capital</p><div class="city-condition"><span>CONDITION INDEX</span><b>72<small>/100</small></b><i><em></em></i><small>MODERATE ACTIVITY</small></div><div class="city-side-stat"><span>TRAFFIC SENSORS</span><b>1,284</b></div><div class="city-side-stat"><span>ROAD INCIDENTS</span><b>16</b></div><div class="city-side-stat"><span>AIR QUALITY</span><b>38 AQI</b></div></aside>
+            <div class="city-map-stage" data-city-mode="traffic"><div class="city-map-wash"></div><svg class="city-map-lines" viewBox="0 0 760 490" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-20 390 C90 315 120 210 235 220 S390 350 500 225 S650 100 790 145"/><path d="M70 -20 C120 90 200 110 260 205 S335 330 300 520"/><path d="M365 -20 C330 110 415 155 465 230 S535 360 585 520"/><path d="M-20 115 C100 170 180 95 290 120 S455 80 555 35 S700 20 790 85"/><path d="M95 520 C180 390 250 355 360 340 S570 345 790 420"/><path d="M-20 270 L780 285"/><path d="M190 -20 L215 520"/></svg><span class="city-district cd1">CENTRO</span><span class="city-district cd2">CHAMARTÍN</span><span class="city-district cd3">RETIRO</span><span class="city-district cd4">ARGANZUELA</span><span class="city-pin cp1"></span><span class="city-pin cp2"></span><span class="city-pin cp3"></span><span class="city-pin cp4"></span><span class="city-pin cp5"></span><span class="city-pin cp6"></span><span class="city-map-tooltip"><i></i><span><b>TRAFFIC DETECTOR</b><small>Intensity · 642 veh/h</small></span></span><div class="city-map-scale">40°25' N &nbsp; 3°42' W <span>MAP DATA / MADRID</span></div><div class="city-map-control"><button class="active" type="button" data-city-mode-button="traffic">TRAFFIC</button><button type="button" data-city-mode-button="air">AIR</button><button type="button" data-city-mode-button="incidents">INCIDENTS</button></div></div>
+          </div>
+          <div class="city-app-footer"><span><i></i> LIVE PUBLIC DATA</span><span>21 DISTRICTS</span><span>MAP / ANALYTICS / ALERTS</span></div>
+          <span class="project-index">01 / CITY INTELLIGENCE</span>
         </div>
         <div class="project-copy">
-          <div class="project-overline"><span>LIVE CITY DATA / DASHBOARD</span><span>2026</span></div>
+          <div class="project-overline"><span>LIVE DATA / MAP-LED DASHBOARD</span><span>2026</span></div>
           <h2>CityPulse<span>↗</span></h2>
-          <p class="project-description">Madrid, in motion. A map-led dashboard that brings public traffic, air-quality and weather data into one view of the city.</p>
-          <div class="project-tags"><span class="tag">LIVE DATA</span><span class="tag">MAP INTERFACE</span><span class="tag">ANALYTICS</span><span class="tag">JAVASCRIPT</span></div>
-          <details class="project-more"><summary><span>Inside the project</span><b>＋</b></summary><div class="project-more-content"><p>Explore traffic sensors, road intensity, incidents, air-monitoring stations, district comparisons and local history. Built around public datasets, with source status and data limitations made visible.</p><div class="project-facts"><span><b>01</b> Public data integrations</span><span><b>02</b> Interactive map layers</span><span><b>03</b> Local analytics & alerts</span></div><a class="project-visit" href="https://github.com/Silverinity/citypulse" target="_blank" rel="noopener noreferrer">Explore the build <span>↗</span></a></div></details>
+          <p class="project-description">A live picture of Madrid. Traffic, air quality, weather and public-space data brought together in one interactive city dashboard.</p>
+          <div class="project-tags"><span class="tag">LIVE DATA</span><span class="tag">INTERACTIVE MAP</span><span class="tag">CITY ANALYTICS</span><span class="tag">JAVASCRIPT</span></div>
+          <details class="project-more"><summary><span>What makes it interesting</span><b>＋</b></summary><div class="project-more-content"><p>Move between map layers, inspect individual traffic sensors and air-monitoring stations, compare districts and follow local trends. Source freshness and data limitations are shown rather than hidden.</p><div class="project-facts"><span><b>01</b> Municipal traffic and road feeds</span><span><b>02</b> Air and weather information</span><span><b>03</b> District analytics and alerts</span></div><span class="project-live-note">LIVE WEBSITE LINK NOT YET CONNECTED</span></div></details>
         </div>
       </article>
       <article class="project-card project-card-featured project-card-forma" data-reveal>
-        <div class="project-visual project-visual-forma" aria-label="Stylised preview of the Forma invoice editor">
-          <div class="forma-windowbar"><span class="window-dots"><i></i><i></i><i></i></span><span>FORMA / INVOICE BUILDER</span><span class="forma-save"><i></i> SAVED</span></div>
-          <div class="forma-preview-workspace"><div class="forma-editor"><span class="forma-mini-label">INVOICE DETAILS</span><div class="forma-field wide"></div><div class="forma-field"></div><div class="forma-field"></div><div class="forma-mini-label items-label">LINE ITEMS</div><div class="forma-row"><i></i><b></b><em></em></div><div class="forma-row"><i></i><b></b><em></em></div><div class="forma-row"><i></i><b></b><em></em></div><div class="forma-add">＋ ADD ITEM</div></div><div class="forma-paper"><div class="paper-top"><b>forma.</b><span>INVOICE</span></div><div class="paper-number">INV—2026—001</div><div class="paper-rule"></div><div class="paper-parties"><div><i>FROM</i><b>Studio North</b><span>hello@studionorth.co</span></div><div><i>BILL TO</i><b>Example Client</b><span>Madrid, Spain</span></div></div><div class="paper-lines"><span>DESCRIPTION</span><span>AMOUNT</span></div><div class="paper-line"><i></i><b>€480.00</b></div><div class="paper-line"><i></i><b>€160.00</b></div><div class="paper-total"><span>TOTAL DUE</span><b>€640.00</b></div><div class="paper-foot">THANK YOU FOR YOUR BUSINESS</div></div></div>
-          <span class="project-index">02 / PRODUCTIVITY TOOL</span>
+        <div class="project-visual project-visual-forma" aria-label="Interactive preview of the Forma invoice builder">
+          <div class="forma-appbar"><span class="forma-wordmark">forma<span>.</span></span><span class="forma-app-title">INVOICE WORKSPACE</span><span class="forma-saved"><i></i> ALL CHANGES SAVED</span></div>
+          <div class="forma-workspace">
+            <div class="forma-control-panel"><div class="forma-panel-heading"><span>NEW DOCUMENT</span><b>01 / 04</b></div><h3>Build your<br>invoice<span>.</span></h3><div class="forma-input-label">YOUR BUSINESS</div><div class="forma-input-demo">North Studio</div><div class="forma-input-label">CLIENT</div><div class="forma-input-demo">Acme Studio</div><div class="forma-input-label">CURRENCY</div><div class="forma-currency-switch" role="group" aria-label="Preview currency"><button class="active" data-forma-currency="EUR" type="button">€ EUR</button><button data-forma-currency="USD" type="button">$ USD</button><button data-forma-currency="GBP" type="button">£ GBP</button></div><div class="forma-add-row">＋ ADD LINE ITEM</div></div>
+            <div class="forma-document-wrap"><div class="forma-document"><div class="forma-doc-top"><span class="forma-doc-logo">forma.</span><span>INVOICE</span></div><div class="forma-doc-id">INV—2026—001</div><div class="forma-doc-rule"></div><div class="forma-doc-parties"><div><small>FROM</small><b>North Studio</b><span>hello@north.studio</span></div><div><small>BILL TO</small><b>Acme Studio</b><span>Madrid, Spain</span></div></div><div class="forma-doc-items-head"><span>DESCRIPTION</span><span>AMOUNT</span></div><div class="forma-doc-line"><span><b>Website design</b><small>Homepage and key pages</small></span><strong><i data-forma-amount="480">€480.00</i></strong></div><div class="forma-doc-line"><span><b>Development</b><small>Responsive build</small></span><strong><i data-forma-amount="160">€160.00</i></strong></div><div class="forma-doc-total"><span>TOTAL DUE</span><b data-forma-total>€640.00</b></div><div class="forma-doc-thanks">THANK YOU FOR YOUR BUSINESS</div></div><div class="forma-doc-shadow"></div></div>
+          </div>
+          <div class="forma-app-footer"><span>LIVE A4 PREVIEW</span><span>CALCULATIONS UPDATE AS YOU TYPE</span><span>PRINT / SAVE PDF ↗</span></div>
+          <span class="project-index">02 / EVERYDAY BUSINESS TOOL</span>
         </div>
         <div class="project-copy">
           <div class="project-overline"><span>INVOICE CREATION / PRODUCT TOOL</span><span>2026</span></div>
           <h2>Forma<span>↗</span></h2>
-          <p class="project-description">A clean invoice builder for small businesses. Add line items, adjust tax and discounts, and watch the A4 invoice update as you work.</p>
-          <div class="project-tags"><span class="tag">LIVE PREVIEW</span><span class="tag">PDF EXPORT</span><span class="tag">AUTO CALCULATIONS</span><span class="tag">LOCAL SAVE</span></div>
-          <details class="project-more"><summary><span>Inside the project</span><b>＋</b></summary><div class="project-more-content"><p>Forma handles business and customer details, multiple line items, totals, currencies, draft autosave and print-to-PDF. Drafts stay in the current browser; it has no account or backend.</p><div class="project-facts"><span><b>01</b> Automatic invoice totals</span><span><b>02</b> Editable A4 preview</span><span><b>03</b> Print / save as PDF</span></div><a class="project-visit" href="https://github.com/Silverinity/forma-invoice-generator" target="_blank" rel="noopener noreferrer">Explore the build <span>↗</span></a></div></details>
+          <p class="project-description">Invoices without the spreadsheet juggling. A focused workspace where the details, calculations and finished document stay in sync.</p>
+          <div class="project-tags"><span class="tag">LIVE DOCUMENT PREVIEW</span><span class="tag">PDF EXPORT</span><span class="tag">AUTO CALCULATIONS</span><span class="tag">LOCAL SAVE</span></div>
+          <details class="project-more"><summary><span>What makes it useful</span><b>＋</b></summary><div class="project-more-content"><p>Add business and customer details, build invoices with multiple line items, adjust tax and discounts, switch currencies and print a clean A4 document. Drafts are saved locally in the current browser.</p><div class="project-facts"><span><b>01</b> Automatic totals and discounts</span><span><b>02</b> Editable A4 document preview</span><span><b>03</b> Browser-based draft saving</span></div><span class="project-live-note">LIVE WEBSITE LINK NOT YET CONNECTED</span></div></details>
         </div>
       </article>
-      <article class="project-card project-card-compact" data-reveal>
-        <a class="project-image-link" href="https://chops-demo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Chops Demo"><div class="project-image"><img src="https://image.thum.io/get/width/1400/crop/900/noanimate/https://chops-demo.netlify.app/" alt="Chops Demo website preview" loading="lazy"><div class="fallback">CHOPS<small>BUSINESS WEBSITE CONCEPT</small></div><span class="project-label">03 / WEBSITE CONCEPT</span></div></a>
-        <div class="project-info"><div><span class="meta muted">LOCAL BUSINESS / SERVICE</span><h3>Chops Demo</h3><p>A website concept for a local service business, with services and contact details easy to find.</p></div><a class="project-arrow" href="https://chops-demo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Chops Demo">↗</a><div class="project-tags"><span class="tag">RESPONSIVE DESIGN</span><span class="tag">CTA STRUCTURE</span><span class="tag">LAYOUT</span></div></div>
-      </article>
-      <article class="project-card project-card-compact" data-reveal>
-        <a class="project-image-link" href="https://pixelandping.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Pixel and Ping"><div class="project-image"><img src="https://image.thum.io/get/width/1400/crop/900/noanimate/https://pixelandping.netlify.app/" alt="Pixel and Ping website preview" loading="lazy"><div class="fallback">PIXEL & PING<small>DIGITAL PRODUCTS CONCEPT</small></div><span class="project-label">04 / DIGITAL PRODUCTS</span></div></a>
-        <div class="project-info"><div><span class="meta muted">DIGITAL PRODUCTS / CREATIVE</span><h3>Pixel & Ping</h3><p>A storefront concept for downloadable code resources, with products and categories easy to browse.</p></div><a class="project-arrow" href="https://pixelandping.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Pixel and Ping">↗</a><div class="project-tags"><span class="tag">PRODUCT PRESENTATION</span><span class="tag">VISUAL SYSTEM</span><span class="tag">WEB DESIGN</span></div></div>
-      </article>
     </div>
-    <div class="work-footnote"><span>PERSONAL PROJECTS / NOT CLIENT COMMISSIONS</span><span>MORE EXPERIMENTS IN PROGRESS ↗</span></div>
+    <article class="project-card project-card-chops" data-reveal>
+      <a class="chops-visual" href="https://chops-demo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Chops Demo website"><img src="https://image.thum.io/get/width/1600/crop/900/noanimate/https://chops-demo.netlify.app/" alt="Chops Demo website preview" loading="lazy"><span class="chops-visual-overlay"><span>03 / WEBSITE CONCEPT</span><b>CHOPS<span>↗</span></b><small>OPEN LIVE DEMO</small></span></a>
+      <div class="chops-copy"><div><span class="project-overline">LOCAL BUSINESS / SERVICE WEBSITE</span><h2>Chops Demo</h2><p>A business website concept focused on clear services, confident presentation and making contact easy.</p></div><div class="chops-side"><span class="project-tags"><span class="tag">RESPONSIVE DESIGN</span><span class="tag">SERVICE LAYOUT</span><span class="tag">CONTACT FLOW</span></span><a href="https://chops-demo.netlify.app/" target="_blank" rel="noopener noreferrer">VISIT THE WEBSITE <b>↗</b></a></div></div>
+    </article>
+    <div class="work-footnote"><span>PERSONAL PROJECTS / NOT CLIENT COMMISSIONS</span><span>DESIGNED AND BUILT INDEPENDENTLY</span></div>
   </div>
 </section>
 <section class="page" id="snippets"><div class="shell page-heading"><p class="eyebrow">02 / THE SNIPPET LIBRARY</p><h1>Useful code.<br><em>Ready to use.</em></h1><p>A set of HTML and CSS examples from my own projects. Copy one into your site, change what you need and use it as a starting point.</p></div>
@@ -504,6 +629,33 @@ document.querySelectorAll(".project-more").forEach((details) => {
     document.querySelectorAll(".project-more").forEach((other) => {
       if (other !== details) other.open = false;
     });
+  });
+});
+
+
+/* Interactive details inside the project previews */
+document.querySelectorAll("[data-city-mode-button]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const stage = button.closest(".city-map-stage");
+    if (!stage) return;
+    stage.dataset.cityMode = button.dataset.cityModeButton;
+    stage.querySelectorAll("[data-city-mode-button]").forEach((item) => item.classList.toggle("active", item === button));
+  });
+});
+document.querySelectorAll("[data-forma-currency]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const card = button.closest(".project-card-forma");
+    if (!card) return;
+    const currency = button.dataset.formaCurrency;
+    const symbols = { EUR: "€", USD: "$", GBP: "£" };
+    const rates = { EUR: 1, USD: 1.08, GBP: .86 };
+    card.querySelectorAll("[data-forma-currency]").forEach((item) => item.classList.toggle("active", item === button));
+    card.querySelectorAll("[data-forma-amount]").forEach((amount) => {
+      const converted = Number(amount.dataset.formaAmount) * rates[currency];
+      amount.textContent = symbols[currency] + converted.toLocaleString("en-GB", {minimumFractionDigits:2,maximumFractionDigits:2});
+    });
+    const total = 640 * rates[currency];
+    card.querySelector("[data-forma-total]").textContent = symbols[currency] + total.toLocaleString("en-GB", {minimumFractionDigits:2,maximumFractionDigits:2});
   });
 });
 
