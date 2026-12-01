@@ -4,7 +4,7 @@
 
 The live portfolio is a single-page HTML site with separate views for Home, Work, Snippets, Services, About and Contact. Navigation switches between those views without loading another page.
 
-The Snippets section includes category filters, copy buttons and a small HTML playground. The project cards link to the two live demos.
+The Snippets section includes category filters, copy buttons and a small HTML playground. The Work view now presents four projects: CityPulse, Forma, Chops Demo and Pixel & Ping. CityPulse and Forma use custom animated interface previews with expandable project notes; the two website concepts retain their live demo links.
 
 ## Visual direction
 
@@ -16,7 +16,7 @@ The Snippets section includes category filters, copy buttons and a small HTML pl
 
 ## Work shown
 
-Chops Demo and Pixel & Ping are personal concepts. They are not commissioned client projects, so the site labels them that way.
+CityPulse and Forma are independent personal software projects. Chops Demo and Pixel & Ping are website concepts. None are commissioned client projects, so the site labels them as personal work.
 
 ## How it is built
 
