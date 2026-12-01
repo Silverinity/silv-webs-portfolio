@@ -230,17 +230,107 @@ items.forEach((item) =&gt; observer.observe(item));</code></pre></div><div class
 </main>
 <footer class="site-footer shell"><span>© <strong id="year">2026</strong> SILV WEBS</span><span>INDEPENDENT WEB DESIGN & DEVELOPMENT</span><span>BUILT BY SILV WEBS ↗</span></footer>
 <script>
-document.querySelectorAll(".project-image img").forEach(img=>img.addEventListener("error",()=>{img.style.display="none";const fallback=img.nextElementSibling;if(fallback)fallback.style.display="grid"}));
-const pages=[...document.querySelectorAll(".page")],navButtons=[...document.querySelectorAll("[data-page]")],nav=document.querySelector("#nav");
-function showPage(name){pages.forEach(p=>p.classList.toggle("active",p.id===name));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===name));nav.classList.remove("open");window.scrollTo({top:0,behavior:"smooth"});history.replaceState(null,"","#"+name)}
-navButtons.forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
-document.querySelector("#menu").addEventListener("click",()=>nav.classList.toggle("open"));
-const hash=location.hash.slice(1);if(pages.some(p=>p.id===hash))showPage(hash);
-document.querySelector("#year").textContent=new Date().getFullYear();
-const filterButtons=[...document.querySelectorAll("[data-filter]")],snippetCards=[...document.querySelectorAll(".snippet-card")],status=document.querySelector("#snippet-status");
-filterButtons.forEach(btn=>btn.addEventListener("click",()=>{filterButtons.forEach(b=>b.classList.toggle("active",b===btn));let count=0;snippetCards.forEach(card=>{const show=btn.dataset.filter==="all"||card.dataset.category===btn.dataset.filter;card.hidden=!show;if(show)count++});status.textContent="Showing "+(btn.dataset.filter==="all"?"all":btn.dataset.filter)+" "+count+" snippets"}));
-document.querySelectorAll(".copy-btn").forEach(btn=>btn.addEventListener("click",async()=>{const code=btn.closest(".snippet-card").querySelector("pre").innerText;try{await navigator.clipboard.writeText(code);btn.textContent="COPIED ✓"}catch{btn.textContent="SELECT CODE"}setTimeout(()=>btn.textContent="COPY CODE ↗",1500)}));
-const editor=document.querySelector("#editor"),preview=document.querySelector("#preview"),initial=editor.value;
-function runPreview(){preview.srcdoc=editor.value}document.querySelector("#run-preview").addEventListener("click",runPreview);document.querySelector("#reset-editor").addEventListener("click",()=>{editor.value=initial;runPreview()});runPreview();
+document.querySelectorAll(".project-image img").forEach((image) => {
+  image.addEventListener("error", () => {
+    image.style.display = "none";
+
+    const fallback = image.nextElementSibling;
+    if (fallback) fallback.style.display = "grid";
+  });
+});
+
+const pages = [...document.querySelectorAll(".page")];
+const pageButtons = [...document.querySelectorAll("[data-page]")];
+const navigation = document.querySelector("#nav");
+
+function showPage(name) {
+  pages.forEach((page) => {
+    page.classList.toggle("active", page.id === name);
+  });
+
+  document.querySelectorAll(".nav button").forEach((button) => {
+    button.classList.toggle("active", button.dataset.page === name);
+  });
+
+  navigation.classList.remove("open");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  history.replaceState(null, "", "#" + name);
+}
+
+pageButtons.forEach((button) => {
+  button.addEventListener("click", () => showPage(button.dataset.page));
+});
+
+document.querySelector("#menu").addEventListener("click", () => {
+  navigation.classList.toggle("open");
+});
+
+const currentPage = location.hash.slice(1);
+if (pages.some((page) => page.id === currentPage)) {
+  showPage(currentPage);
+}
+
+document.querySelector("#year").textContent = new Date().getFullYear();
+
+const filterButtons = [...document.querySelectorAll("[data-filter]")];
+const snippetCards = [...document.querySelectorAll(".snippet-card")];
+const snippetStatus = document.querySelector("#snippet-status");
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    filterButtons.forEach((item) => {
+      item.classList.toggle("active", item === button);
+    });
+
+    let visibleCount = 0;
+
+    snippetCards.forEach((card) => {
+      const isVisible = button.dataset.filter === "all" ||
+        card.dataset.category === button.dataset.filter;
+
+      card.hidden = !isVisible;
+      if (isVisible) visibleCount += 1;
+    });
+
+    const category = button.dataset.filter === "all"
+      ? "all"
+      : button.dataset.filter;
+
+    snippetStatus.textContent = `Showing ${category} ${visibleCount} snippets`;
+  });
+});
+
+document.querySelectorAll(".copy-btn").forEach((button) => {
+  button.addEventListener("click", async () => {
+    const code = button.closest(".snippet-card").querySelector("pre").innerText;
+
+    try {
+      await navigator.clipboard.writeText(code);
+      button.textContent = "COPIED ✓";
+    } catch {
+      button.textContent = "SELECT CODE";
+    }
+
+    setTimeout(() => {
+      button.textContent = "COPY CODE ↗";
+    }, 1500);
+  });
+});
+
+const editor = document.querySelector("#editor");
+const preview = document.querySelector("#preview");
+const initialCode = editor.value;
+
+function runPreview() {
+  preview.srcdoc = editor.value;
+}
+
+document.querySelector("#run-preview").addEventListener("click", runPreview);
+document.querySelector("#reset-editor").addEventListener("click", () => {
+  editor.value = initialCode;
+  runPreview();
+});
+
+runPreview();
 </script>
 </body></html>
